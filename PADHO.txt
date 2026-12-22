@@ -1,0 +1,6 @@
+ascii-portrait-FINAL.html  : ise browser (Chrome) mein kholo. Mobile aur computer dono ke liye.
+purane-versions/           : pehle wale versions
+original-project/          : original code (MIT license)
+photo.jpg                  : aapki photo
+
+Dhyan do: HTML files aur photo.jpg mein aapki photo hai.
